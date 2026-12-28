@@ -106,6 +106,28 @@ const report = await page.evaluate(() => {
   const scr = phones.map((p) => {
     const s = p.querySelector('.scr');
     const r = s.getBoundingClientRect();
+    const dk = p.querySelector('.dock');
+    const dkTop = dk ? dk.getBoundingClientRect().top : r.bottom;
+    // every visible content node that sits inside the dock band or escapes the frame
+    const underDock = [...s.querySelectorAll('.body *')]
+      .filter((el) => {
+        if (el.closest('.dock') || el.closest('.screen-fade')) return false;
+        const cs = getComputedStyle(el);
+        if (cs.display === 'none' || cs.visibility === 'hidden') return false;
+        const b = el.getBoundingClientRect();
+        if (b.width === 0 || b.height === 0) return false;
+        const leaf = el.children.length === 0 && el.textContent.trim().length > 0;
+        return leaf && b.bottom > dkTop + 1;
+      })
+      .map((el) => el.textContent.replace(/\s+/g, ' ').trim().slice(0, 40));
+    const outsideX = [...s.querySelectorAll('.body *')]
+      .filter((el) => {
+        const b = el.getBoundingClientRect();
+        if (b.width === 0 || b.height === 0) return false;
+        return b.right > r.right + 1 || b.left < r.left - 1;
+      })
+      .map((el) => el.className || el.tagName);
+    const overDock = docklessNoDock(p);
     return {
       dock: !!p.querySelector('.dock'),
       tabs: [...p.querySelectorAll('.dock-item')].map((d) => d.textContent.replace(/\s+/g, ' ').trim()),
@@ -113,11 +135,13 @@ const report = await page.evaluate(() => {
       h: Math.round(r.height),
       scrollH: s.scrollHeight,
       clientH: s.clientHeight,
+      underDock: docklessNoDock(p) ? underDock.slice(0, 6) : [],
+      outsideX: outsideX.slice(0, 6),
+      title: (p.querySelector('.appbar h1')?.textContent || p.querySelector('.pw-nm')?.textContent || '').trim(),
     };
   });
   const adm = document.querySelector('#adminDash');
   const missing = [...document.querySelectorAll('img')].filter((i) => !i.complete || i.naturalWidth === 0).map((i) => i.getAttribute('src'));
-  return {
     boardW: document.getElementById('board').offsetWidth,
     boardH: document.getElementById('board').offsetHeight,
     phones: scr,

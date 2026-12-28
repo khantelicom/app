@@ -1,0 +1,23 @@
+{
+  "name": "khan-telecom-presentation",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 3000",
+    "capture": "node scripts/capture.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource/hind-siliguri": "^6.0.0",
+    "@fontsource/inter": "^6.0.1",
+    "@fontsource/noto-sans-bengali": "^6.0.0",
+    "@fontsource/poppins": "^6.0.0"
+  }
+}

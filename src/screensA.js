@@ -107,7 +107,7 @@ ${appbar({
 
   <div style="display:flex;align-items:flex-start;gap:8px;margin-top:11px">
     <span style="width:16px;height:16px;border-radius:5px;background:linear-gradient(150deg,#4A8BFF,#1E6BFF);display:grid;place-items:center;color:#fff;flex:none;margin-top:1px">${icon('check', '', 11)}</span>
-    <span style="font-size:10px;color:#5E6E88;line-height:1.5">আমি <b style="color:var(--blue)">শর্তাবলী</b> ও <b style="color:var(--blue)">প্রাইভেসি পলিসি</b> পড়েছি এবং সম্মত আছি। भूल-প্রাপ্ত তথ্য যাচাই সাপেক্ষে।</span>
+    <span style="font-size:10px;color:#5E6E88;line-height:1.5">আমি <b style="color:var(--blue)">শর্তাবলী</b> ও <b style="color:var(--blue)">প্রাইভেসি পলিসি</b> পড়েছি এবং সম্মত আছি। প্রদত্ত তথ্য যাচাই সাপেক্ষে।</span>
   </div>
 
   <div class="btn btn-primary" style="margin-top:11px">${icon('checkC')} রেজিস্ট্রেশন করুন</div>

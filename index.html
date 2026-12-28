@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="bn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>খান টেলিকম (Khan Telecom) — সম্পূর্ণ অ্যাপ সিস্টেম প্রেজেন্টেশন</title>
+    <meta name="description" content="Khan Telecom — complete FinTech, E-commerce & Digital Service app system blueprint: 10 mobile screens + admin login + dark admin control dashboard on one presentation canvas." />
+    <link rel="icon" type="image/jpeg" href="/logo.jpeg" />
+    <style>
+      html, body { background: #050d1b; }
+      body.export #board { transform: none !important; }
+      body.export #viewport { height: auto !important; overflow: visible !important; }
+      body.standalone {
+        background:
+          radial-gradient(900px 640px at 50% -10%, rgba(30, 107, 255, .3), transparent 62%),
+          radial-gradient(700px 520px at 88% 100%, rgba(212, 175, 55, .18), transparent 62%),
+          linear-gradient(180deg, #07142a 0%, #050d1b 100%);
+        min-height: 100vh;
+      }
+      body.standalone #viewport {
+        display: flex; align-items: flex-start; justify-content: center;
+        min-height: 100vh; padding: 44px 16px 60px; overflow: visible;
+      }
+      body.standalone .scr .sbar { flex: none; }
+    </style>
+  </head>
+  <body>
+    <div id="viewport">
+      <div id="board"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

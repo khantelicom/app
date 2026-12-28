@@ -22,7 +22,7 @@ const server = http.createServer(async (req, res) => {
     res.end(await readFile(file));
   } catch (e) { res.writeHead(500); res.end(String(e)); }
 });
-await new Promise((r) => server.listen(0, '127.0.0.1', r));
+await new Promise((r) => server.listen(0, '0.0.0.0', r));
 const base = `http://127.0.0.1:${server.address().port}/?export=1`;
 
 const browser = await chromium.launch({

@@ -352,35 +352,35 @@ ${appbar({
 
   <!-- quick actions -->
   <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:7px">
-    <div style="border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;background:linear-gradient(150deg,#F2F7FF,#E4EEFF);border:1px solid #D5E5FD">
+    <div style="border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;background:linear-gradient(150deg,#F2F7FF,#E4EEFF);border:1px solid #D5E5FD">
       <span class="tile sm t-solid" style="width:30px;height:30px;border-radius:10px">${icon('send', '', 15)}</span>
       <span style="font-size:9.5px;font-weight:700;color:#1247C2">সেন্ড মানি</span>
     </div>
-    <div style="border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:1px solid #E9EFF9">
+    <div style="border-radius:15px;padding:6px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;background:#fff;border:1px solid #E9EFF9">
       <span class="tile sm t-gold" style="width:30px;height:30px;border-radius:10px">${icon('download', '', 15)}</span>
       <span style="font-size:9.5px;font-weight:700;color:#38475F">ডাউনলোড হিস্ট্রি</span>
     </div>
-    <div style="border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:1px solid #E9EFF9">
+    <div style="border-radius:15px;padding:6px 6px;display:flex;flex-direction:column;align-items:center;gap:3px;background:#fff;border:1px solid #E9EFF9">
       <span class="tile sm t-navy" style="width:30px;height:30px;border-radius:10px">${icon('printer', '', 15)}</span>
       <span style="font-size:9.5px;font-weight:700;color:#38475F">প্রিন্ট হিস্ট্রি</span>
     </div>
   </div>
 
   <div class="section-h" style="margin:7px 0 4px"><h3>অর্ডার হিস্ট্রি</h3><a>সব দেখুন ${icon('chevR')}</a></div>
-  <div style="display:flex;flex-direction:column;gap:5px">
+  <div style="display:flex;flex-direction:column;gap:4px">
     ${orderRow('edit', 't-purple', 'এনআইডি সংশোধন', '#KT-20481', 'প্রসেসিং', 'pill-amber', '৳১৫০')}
     ${orderRow('id', 't-blue', 'NID ফটোকপি · প্রিন্ট', '#KT-20474', 'ডেলিভারি সম্পন্ন', 'pill-green', '৳২০')}
     ${orderRow('receipt', 't-teal', 'জিরো রিটার্ন দাখিল', '#KT-20466', 'প্রস্তুত', 'pill-blue', '৳৩০০')}
   </div>
 
   <div class="section-h" style="margin:7px 0 4px"><h3>অ্যাকাউন্ট সেটিংস</h3></div>
-  <div style="display:flex;flex-direction:column;gap:5px">
+  <div style="display:flex;flex-direction:column;gap:4px">
     ${setRow('user', 't-blue', 'প্রোফাইল এডিট করুন')}
     ${setRow('lock', 't-navy', 'পাসওয়ার্ড পরিবর্তন')}
     ${setRow('bell', 't-orange', 'নোটিফিকেশন ও অ্যালার্ট')}
     ${setRow('headset', 't-green', 'সাপোর্ট ও হেল্প সেন্টার')}
   </div>
-  <div class="btn btn-xs" style="margin-top:6px;height:36px;border-radius:13px;color:#C4303F;background:#FFF1F2;border:1px solid #FFD5DA;font-size:12px">${icon('logout')} লগআউট করুন</div>
+  <div class="btn btn-xs" style="margin-top:5px;height:35px;border-radius:13px;color:#C4303F;background:#FFF1F2;border:1px solid #FFD5DA;font-size:12px">${icon('logout')} লগআউট করুন</div>
 </div>`;
 
 export const screensB = [

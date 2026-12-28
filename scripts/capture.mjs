@@ -128,7 +128,12 @@ const report = await page.evaluate(() => {
       })
       .map((el) => el.className || el.tagName);
     const overDockless = !dk;
+    const bodyEl = s.querySelector('.body');
+    const kids = bodyEl ? [...bodyEl.children] : [];
+    const lastBottom = kids.length ? Math.max(...kids.map((k) => k.getBoundingClientRect().bottom)) : null;
+    const clearance = lastBottom == null ? null : Math.round(dkTop - lastBottom);
     return {
+      clearance,
       dock: !!p.querySelector('.dock'),
       tabs: [...p.querySelectorAll('.dock-item')].map((d) => d.textContent.replace(/\s+/g, ' ').trim()),
       w: Math.round(r.width),

@@ -326,10 +326,10 @@ ${appbar({
 })}
 <div class="body" style="padding-top:2px">
   <!-- shop profile card -->
-  <div style="border-radius:22px;padding:12px 13px;background:linear-gradient(140deg,#123C86 0%,#0F2547 46%,#0A1931 100%);box-shadow:0 24px 42px -22px rgba(10,25,49,.95),inset 0 1px 0 rgba(255,255,255,.2);position:relative;overflow:hidden">
+  <div style="border-radius:22px;padding:10px 12px;background:linear-gradient(140deg,#123C86 0%,#0F2547 46%,#0A1931 100%);box-shadow:0 24px 42px -22px rgba(10,25,49,.95),inset 0 1px 0 rgba(255,255,255,.2);position:relative;overflow:hidden">
     <span style="position:absolute;right:-40px;top:-46px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 40% 40%,rgba(30,107,255,.55),transparent 68%)"></span>
     <div style="position:relative;display:flex;align-items:center;gap:10px">
-      <span style="width:50px;height:50px;border-radius:16px;overflow:hidden;background:#fff;border:2px solid rgba(255,255,255,.6);flex:none">
+      <span style="width:46px;height:46px;border-radius:15px;overflow:hidden;background:#fff;border:2px solid rgba(255,255,255,.6);flex:none">
         <img src="/logo.jpeg" alt="রফিক টেলিকম স্টোর" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block">
       </span>
       <div class="min-w-0 flex-1">
@@ -341,7 +341,7 @@ ${appbar({
         </div>
       </div>
     </div>
-    <div style="position:relative;display:flex;align-items:center;gap:9px;margin-top:11px;padding:9px 11px;border-radius:16px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px)">
+    <div style="position:relative;display:flex;align-items:center;gap:9px;margin-top:8px;padding:7px 10px;border-radius:15px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(10px)">
       <div>
         <div style="font-size:9px;color:#A8BEE2">ওয়ালেট ব্যালেন্স</div>
         <div class="num" style="font-size:18px;font-weight:700;color:#fff;line-height:1.2">৳১২,৫০০.০০</div>
@@ -351,7 +351,7 @@ ${appbar({
   </div>
 
   <!-- quick actions -->
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:9px">
+  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:7px">
     <div style="border-radius:16px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;gap:4px;background:linear-gradient(150deg,#F2F7FF,#E4EEFF);border:1px solid #D5E5FD">
       <span class="tile sm t-solid" style="width:30px;height:30px;border-radius:10px">${icon('send', '', 15)}</span>
       <span style="font-size:9.5px;font-weight:700;color:#1247C2">সেন্ড মানি</span>
@@ -366,21 +366,21 @@ ${appbar({
     </div>
   </div>
 
-  <div class="section-h" style="margin:10px 0 6px"><h3>অর্ডার হিস্ট্রি</h3><a>সব দেখুন ${icon('chevR')}</a></div>
+  <div class="section-h" style="margin:7px 0 4px"><h3>অর্ডার হিস্ট্রি</h3><a>সব দেখুন ${icon('chevR')}</a></div>
   <div style="display:flex;flex-direction:column;gap:5px">
     ${orderRow('edit', 't-purple', 'এনআইডি সংশোধন', '#KT-20481', 'প্রসেসিং', 'pill-amber', '৳১৫০')}
     ${orderRow('id', 't-blue', 'NID ফটোকপি · প্রিন্ট', '#KT-20474', 'ডেলিভারি সম্পন্ন', 'pill-green', '৳২০')}
     ${orderRow('receipt', 't-teal', 'জিরো রিটার্ন দাখিল', '#KT-20466', 'প্রস্তুত', 'pill-blue', '৳৩০০')}
   </div>
 
-  <div class="section-h" style="margin:10px 0 6px"><h3>অ্যাকাউন্ট সেটিংস</h3></div>
+  <div class="section-h" style="margin:7px 0 4px"><h3>অ্যাকাউন্ট সেটিংস</h3></div>
   <div style="display:flex;flex-direction:column;gap:5px">
     ${setRow('user', 't-blue', 'প্রোফাইল এডিট করুন')}
     ${setRow('lock', 't-navy', 'পাসওয়ার্ড পরিবর্তন')}
     ${setRow('bell', 't-orange', 'নোটিফিকেশন ও অ্যালার্ট')}
     ${setRow('headset', 't-green', 'সাপোর্ট ও হেল্প সেন্টার')}
   </div>
-  <div class="btn btn-xs" style="margin-top:9px;height:38px;border-radius:13px;color:#C4303F;background:#FFF1F2;border:1px solid #FFD5DA;font-size:12px">${icon('logout')} লগআউট করুন</div>
+  <div class="btn btn-xs" style="margin-top:6px;height:36px;border-radius:13px;color:#C4303F;background:#FFF1F2;border:1px solid #FFD5DA;font-size:12px">${icon('logout')} লগআউট করুন</div>
 </div>`;
 
 export const screensB = [

@@ -225,7 +225,7 @@ ${appbar({
 })}
 <div class="body" style="padding-top:0">
   <div class="field" style="height:38px">${icon('search')}<span class="ph">সার্ভিস খুঁজুন...</span><span class="trail">${icon('sliders')}</span></div>
-  <div class="chiprow" style="margin-top:8px">
+  <div class="chiprow" style="margin-top:6px">
     <span class="chip on">সব</span>
     <span class="chip">ইনস্ট্যান্ট</span>
     <span class="chip">আবেদন সেবা</span>
@@ -234,8 +234,8 @@ ${appbar({
     <span class="chip">ট্যাক্স</span>
     <span class="chip">ডকুমেন্ট</span>
   </div>
-  <div style="font-size:9px;color:#8394AD;margin:7px 2px 7px;display:flex;align-items:center;gap:5px">${icon('rotate', '', 11)} রেট ও সার্ভিস অ্যাডমিন প্যানেল থেকে আপডেটযোগ্য</div>
-  <div style="display:flex;flex-direction:column;gap:4px">
+  <div style="font-size:9px;color:#8394AD;margin:5px 2px 5px;display:flex;align-items:center;gap:5px">${icon('rotate', '', 11)} রেট ও সার্ভিস অ্যাডমিন প্যানেল থেকে আপডেটযোগ্য</div>
+  <div class="svc-tight" style="display:flex;flex-direction:column;gap:3px">
     ${services.map(([ic, tone, name, sub, rate, type]) => svcRow({ ic, tone, name, sub, rate, type })).join('')}
   </div>
 </div>`;
@@ -249,7 +249,7 @@ ${appbar({
   right: `<span class="pill pill-rate" style="font-size:11px">৳১৫০</span>`,
 })}
 <div class="body tight" style="padding-top:0">
-  <div class="card" style="padding:8px 10px;display:flex;align-items:center;gap:9px;border-radius:16px;background:linear-gradient(120deg,#F3F8FF,#EAF2FF);border-color:#DAE7FB">
+  <div class="card" style="padding:6px 10px;display:flex;align-items:center;gap:9px;border-radius:16px;background:linear-gradient(120deg,#F3F8FF,#EAF2FF);border-color:#DAE7FB">
     <span class="tile sm t-purple">${icon('edit')}</span>
     <div style="min-width:0">
       <div style="font-size:11.5px;font-weight:700">এনআইডি সংশোধন <span class="pill pill-apply" style="margin-left:3px">আবেদন সেবা</span></div>
@@ -257,7 +257,7 @@ ${appbar({
     </div>
   </div>
 
-  <div class="grid grid-cols-2 gap-x-[7px] gap-y-[5px]" style="margin-top:7px">
+  <div class="grid grid-cols-2 gap-x-[7px] gap-y-[4px]" style="margin-top:6px">
     <div><label class="lbl">আবেদনকারীর নাম (বাংলা) <span style="color:#D93A4A">*</span></label>
       <div class="field">${icon('user')}<span class="val">রফিক হোসেন</span></div></div>
     <div><label class="lbl">Applicant Name (English) <span style="color:#D93A4A">*</span></label>
@@ -280,8 +280,8 @@ ${appbar({
       <div class="field area">${icon('file')}<span class="val" style="font-weight:500;font-size:11px;line-height:1.4">সার্ভার কপি ও জন্ম নিবন্ধনের সাথে নামের বানান মিলছে না, তাই সংশোধন প্রয়োজন।</span></div></div>
   </div>
 
-  <label class="lbl" style="margin-top:6px">ডকুমেন্ট আপলোড (একাধিক) <span style="color:#D93A4A">*</span></label>
-  <div style="border-radius:15px;border:1.5px dashed #B9CFF2;background:linear-gradient(150deg,#F7FAFF,#EDF4FF);padding:8px 10px;display:flex;align-items:center;gap:9px">
+  <label class="lbl" style="margin-top:4px">ডকুমেন্ট আপলোড (একাধিক) <span style="color:#D93A4A">*</span></label>
+  <div style="border-radius:15px;border:1.5px dashed #B9CFF2;background:linear-gradient(150deg,#F7FAFF,#EDF4FF);padding:6px 10px;display:flex;align-items:center;gap:9px">
     <span class="tile sm t-solid">${icon('upload')}</span>
     <div style="flex:1;min-width:0">
       <div style="font-size:10.5px;font-weight:700">ফাইল আপলোড করুন <span style="font-weight:500;color:var(--muted)">(JPG/PNG/PDF)</span></div>
@@ -293,28 +293,28 @@ ${appbar({
     </div>
   </div>
 
-  <div class="grid grid-cols-2 gap-x-[8px]" style="margin-top:6px">
+  <div class="grid grid-cols-2 gap-x-[8px]" style="margin-top:4px">
     <div class="col-span-2"><label class="lbl">ঠিকানা (Address) <span style="color:#D93A4A">*</span></label>
       <div class="field">${icon('pin')}<span class="val">বাজার রোড, কিশোরগঞ্জ সদর, ঢাকা</span></div></div>
   </div>
 
-  <label class="lbl" style="margin-top:6px">ডেলিভারি অপশন</label>
+  <label class="lbl" style="margin-top:4px">ডেলিভারি অপশন</label>
   <div class="seg grid-cols-3">
     <div>${icon('download')} ডাউনলোড</div>
     <div>${icon('printer')} প্রিন্ট</div>
     <div class="on">${icon('truck')} হোম ডেলিভারি</div>
   </div>
 
-  <label class="lbl" style="margin-top:6px">পেমেন্ট অপশন</label>
+  <label class="lbl" style="margin-top:4px">পেমেন্ট অপশন</label>
   <div class="seg grid-cols-3">
     <div>${icon('wallet')} ওয়ালেট</div>
     <div>${icon('send')} সেন্ড মানি</div>
     <div class="on">${icon('cash')} ক্যাশ অন ডেলিভারি</div>
   </div>
 
-  <div class="btn btn-primary" style="height:40px;margin-top:7px;font-size:13.5px">${icon('checkC')} আবেদন জমা দিন</div>
+  <div class="btn btn-primary" style="height:38px;margin-top:7px;font-size:13.5px">${icon('checkC')} আবেদন জমা দিন</div>
 
-  <div style="margin-top:6px;border-radius:13px;padding:6px 10px;display:flex;gap:7px;background:linear-gradient(120deg,#FFF8E7,#FDF0CF);border:1px solid #F0DDA8">
+  <div style="margin-top:5px;border-radius:13px;padding:5px 10px;display:flex;gap:7px;background:linear-gradient(120deg,#FFF8E7,#FDF0CF);border:1px solid #F0DDA8">
     <span style="color:#A47E1B;flex:none;display:block">${icon('clock', '', 15)}</span>
     <span style="font-size:9.5px;color:#7A5F16;line-height:1.45;font-weight:600">যাচাই ও প্রসেসিংয়ে কয়েক ঘণ্টা থেকে কয়েক দিন সময় লাগতে পারে; সাথে সাথে ডেলিভারি নয়।</span>
   </div>

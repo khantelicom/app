@@ -55,6 +55,7 @@ const out = await page.evaluate(() => {
       dockTop: dk ? Math.round(dk.getBoundingClientRect().top) : null,
       scrollH: host ? host.scrollHeight : null,
       children: kids.map(brief),
+      inner: key === 'login' && kids[1] ? [...kids[1].children].map(brief) : undefined,
     };
   });
   const dash = document.querySelector('#adminDash');

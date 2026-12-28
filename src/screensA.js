@@ -248,7 +248,7 @@ ${appbar({
   sub: 'এনআইডি সংশোধন · আবেদন সেবা',
   right: `<span class="pill pill-rate" style="font-size:11px">৳১৫০</span>`,
 })}
-<div class="body" style="padding-top:0">
+<div class="body tight" style="padding-top:0">
   <div class="card" style="padding:8px 10px;display:flex;align-items:center;gap:9px;border-radius:16px;background:linear-gradient(120deg,#F3F8FF,#EAF2FF);border-color:#DAE7FB">
     <span class="tile sm t-purple">${icon('edit')}</span>
     <div style="min-width:0">
@@ -257,7 +257,7 @@ ${appbar({
     </div>
   </div>
 
-  <div class="grid grid-cols-2 gap-x-[8px] gap-y-[7px]" style="margin-top:9px">
+  <div class="grid grid-cols-2 gap-x-[7px] gap-y-[5px]" style="margin-top:7px">
     <div><label class="lbl">আবেদনকারীর নাম (বাংলা) <span style="color:#D93A4A">*</span></label>
       <div class="field">${icon('user')}<span class="val">রফিক হোসেন</span></div></div>
     <div><label class="lbl">Applicant Name (English) <span style="color:#D93A4A">*</span></label>
@@ -280,7 +280,7 @@ ${appbar({
       <div class="field area">${icon('file')}<span class="val" style="font-weight:500;font-size:11px;line-height:1.4">সার্ভার কপি ও জন্ম নিবন্ধনের সাথে নামের বানান মিলছে না, তাই সংশোধন প্রয়োজন।</span></div></div>
   </div>
 
-  <label class="lbl" style="margin-top:8px">ডকুমেন্ট আপলোড (একাধিক) <span style="color:#D93A4A">*</span></label>
+  <label class="lbl" style="margin-top:6px">ডকুমেন্ট আপলোড (একাধিক) <span style="color:#D93A4A">*</span></label>
   <div style="border-radius:15px;border:1.5px dashed #B9CFF2;background:linear-gradient(150deg,#F7FAFF,#EDF4FF);padding:8px 10px;display:flex;align-items:center;gap:9px">
     <span class="tile sm t-solid">${icon('upload')}</span>
     <div style="flex:1;min-width:0">
@@ -293,28 +293,28 @@ ${appbar({
     </div>
   </div>
 
-  <div class="grid grid-cols-2 gap-x-[8px]" style="margin-top:8px">
+  <div class="grid grid-cols-2 gap-x-[8px]" style="margin-top:6px">
     <div class="col-span-2"><label class="lbl">ঠিকানা (Address) <span style="color:#D93A4A">*</span></label>
       <div class="field">${icon('pin')}<span class="val">বাজার রোড, কিশোরগঞ্জ সদর, ঢাকা</span></div></div>
   </div>
 
-  <label class="lbl" style="margin-top:8px">ডেলিভারি অপশন</label>
+  <label class="lbl" style="margin-top:6px">ডেলিভারি অপশন</label>
   <div class="seg grid-cols-3">
     <div>${icon('download')} ডাউনলোড</div>
     <div>${icon('printer')} প্রিন্ট</div>
     <div class="on">${icon('truck')} হোম ডেলিভারি</div>
   </div>
 
-  <label class="lbl" style="margin-top:8px">পেমেন্ট অপশন</label>
+  <label class="lbl" style="margin-top:6px">পেমেন্ট অপশন</label>
   <div class="seg grid-cols-3">
     <div>${icon('wallet')} ওয়ালেট</div>
     <div>${icon('send')} সেন্ড মানি</div>
     <div class="on">${icon('cash')} ক্যাশ অন ডেলিভারি</div>
   </div>
 
-  <div class="btn btn-primary" style="height:42px;margin-top:9px;font-size:13.5px">${icon('checkC')} আবেদন জমা দিন</div>
+  <div class="btn btn-primary" style="height:40px;margin-top:7px;font-size:13.5px">${icon('checkC')} আবেদন জমা দিন</div>
 
-  <div style="margin-top:8px;border-radius:13px;padding:7px 10px;display:flex;gap:7px;background:linear-gradient(120deg,#FFF8E7,#FDF0CF);border:1px solid #F0DDA8">
+  <div style="margin-top:6px;border-radius:13px;padding:6px 10px;display:flex;gap:7px;background:linear-gradient(120deg,#FFF8E7,#FDF0CF);border:1px solid #F0DDA8">
     <span style="color:#A47E1B;flex:none;display:block">${icon('clock', '', 15)}</span>
     <span style="font-size:9.5px;color:#7A5F16;line-height:1.45;font-weight:600">যাচাই ও প্রসেসিংয়ে কয়েক ঘণ্টা থেকে কয়েক দিন সময় লাগতে পারে; সাথে সাথে ডেলিভারি নয়।</span>
   </div>

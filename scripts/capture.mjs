@@ -127,7 +127,7 @@ const report = await page.evaluate(() => {
         return b.right > r.right + 1 || b.left < r.left - 1;
       })
       .map((el) => el.className || el.tagName);
-    const overDock = docklessNoDock(p);
+    const overDockless = !dk;
     return {
       dock: !!p.querySelector('.dock'),
       tabs: [...p.querySelectorAll('.dock-item')].map((d) => d.textContent.replace(/\s+/g, ' ').trim()),
@@ -135,23 +135,23 @@ const report = await page.evaluate(() => {
       h: Math.round(r.height),
       scrollH: s.scrollHeight,
       clientH: s.clientHeight,
-      underDock: docklessNoDock(p) ? underDock.slice(0, 6) : [],
+      underDock: overDockless ? [] : underDock.slice(0, 6),
       outsideX: outsideX.slice(0, 6),
       title: (p.querySelector('.appbar h1')?.textContent || p.querySelector('.pw-nm')?.textContent || '').trim(),
     };
   });
   const adm = document.querySelector('#adminDash');
   const missing = [...document.querySelectorAll('img')].filter((i) => !i.complete || i.naturalWidth === 0).map((i) => i.getAttribute('src'));
+  return {
     boardW: document.getElementById('board').offsetWidth,
     boardH: document.getElementById('board').offsetHeight,
     phones: scr,
     adminDash: adm ? { w: adm.offsetWidth, h: adm.offsetHeight } : null,
     fonts: {
-      hind: document.fonts.check('16px "Hind Siliguri"'),
-      noto: document.fonts.check('16px "Noto Sans Bengali"'),
-      inter: document.fonts.check('16px "Inter"'),
-      poppins: document.fonts.check('16px "Poppins"'),
-      loaded: [...document.fonts].map((f) => `${f.family} ${f.weight} ${f.status}`).slice(0, 40),
+      hind: [...document.fonts].some((f) => f.family.includes('Hind Siliguri') && f.status === 'loaded'),
+      noto: [...document.fonts].some((f) => f.family.includes('Noto Sans Bengali') && f.status === 'loaded'),
+      inter: [...document.fonts].some((f) => f.family.includes('Inter') && f.status === 'loaded'),
+      poppins: [...document.fonts].some((f) => f.family.includes('Poppins') && f.status === 'loaded'),
     },
     missingImages: missing,
     text: (de.innerText || '').length,

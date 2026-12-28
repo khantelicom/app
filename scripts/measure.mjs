@@ -41,20 +41,20 @@ const out = await page.evaluate(() => {
   };
   const res = {};
   const phones = [...document.querySelectorAll('.phone')];
-  const targets = { 3: 'services', 4: 'application', 9: 'profile', 10: 'adminLogin' };
+  const targets = { 0: 'login', 2: 'home', 3: 'services', 4: 'application', 9: 'profile', 10: 'adminLogin' };
   phones.forEach((p, i) => {
     const key = targets[i];
     if (!key) return;
     const s = p.querySelector('.scr');
     const sr = s.getBoundingClientRect();
     const dk = p.querySelector('.dock');
-    const body = s.querySelector('.body') || s.querySelector('.al-login') || s.querySelector('[style*="flex-direction:column"]');
-    const host = p.querySelector('.al-login') || body;
+    const host = p.querySelector('.al-login') || s.querySelector('.body') || s;
+    const kids = [...host.children].filter((c) => !c.classList.contains('sbar') && !c.classList.contains('dock') && !c.classList.contains('screen-fade'));
     res[key] = {
       frameTop: Math.round(sr.top), frameBottom: Math.round(sr.bottom),
       dockTop: dk ? Math.round(dk.getBoundingClientRect().top) : null,
       scrollH: host ? host.scrollHeight : null,
-      children: host ? [...host.children].map(brief) : [],
+      children: kids.map(brief),
     };
   });
   const dash = document.querySelector('#adminDash');

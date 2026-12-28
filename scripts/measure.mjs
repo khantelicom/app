@@ -56,6 +56,7 @@ const out = await page.evaluate(() => {
       scrollH: host ? host.scrollHeight : null,
       children: kids.map(brief),
       inner: key === 'login' && kids[1] ? [...kids[1].children].map(brief) : undefined,
+      sheetKids: key === 'login' && kids[1] && kids[1].children[1] ? [...kids[1].children[1].children].map(brief) : undefined,
     };
   });
   const dash = document.querySelector('#adminDash');

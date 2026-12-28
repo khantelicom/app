@@ -23,19 +23,19 @@ export const adminLoginInner = `
 <div style="position:absolute;left:-70px;top:40px;width:250px;height:250px;border-radius:50%;background:radial-gradient(circle at 45% 45%,rgba(30,107,255,.45),transparent 68%);pointer-events:none"></div>
 <div style="position:absolute;right:-80px;top:-50px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(212,175,55,.32),transparent 68%);pointer-events:none"></div>
 <div style="position:absolute;left:30%;bottom:-70px;width:260px;height:200px;border-radius:50%;background:radial-gradient(circle at 50% 50%,rgba(30,107,255,.25),transparent 70%);pointer-events:none"></div>
-<div style="position:relative;flex:1;display:flex;flex-direction:column;padding:6px 15px 10px">
+<div class="al-login" style="position:relative;flex:1;display:flex;flex-direction:column;padding:4px 15px 8px">
   <!-- brand -->
   <div style="display:flex;flex-direction:column;align-items:center;text-align:center;padding-top:6px">
-    <span style="position:relative;width:62px;height:62px;border-radius:21px;overflow:hidden;background:#fff;border:2px solid rgba(212,175,55,.75);box-shadow:0 18px 34px -14px rgba(0,0,0,.9),0 0 26px rgba(212,175,55,.35);flex:none">
+    <span style="position:relative;width:56px;height:56px;border-radius:19px;overflow:hidden;background:#fff;border:2px solid rgba(212,175,55,.75);box-shadow:0 18px 34px -14px rgba(0,0,0,.9),0 0 26px rgba(212,175,55,.35);flex:none">
       <img src="/logo.jpeg" alt="খান টেলিকম" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block">
     </span>
-    <div style="display:flex;align-items:center;gap:6px;margin-top:10px;font-size:21px;font-weight:700;color:#fff;line-height:1.1">খান টেলিকম ${verified('')}</div>
+    <div style="display:flex;align-items:center;gap:6px;margin-top:7px;font-size:21px;font-weight:700;color:#fff;line-height:1.1">খান টেলিকম ${verified('')}</div>
     <div style="font-family:var(--lat);font-size:9.5px;letter-spacing:2.4px;color:#F1DC9C;font-weight:600;margin-top:5px">ADMIN CONTROL PANEL</div>
     <span class="pill pill-code" style="margin-top:8px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);color:#B9CBE6">${icon('lock')} /adminkhan · secured route</span>
   </div>
 
   <!-- secure login card -->
-  <div class="glass-dark" style="border-radius:22px;padding:13px 14px 12px;margin-top:14px;position:relative;box-shadow:0 26px 46px -26px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.16)">
+  <div class="glass-dark" style="border-radius:22px;padding:10px 13px 10px;margin-top:10px;position:relative;box-shadow:0 26px 46px -26px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.16)">
     <div style="display:flex;align-items:center;gap:9px;margin-bottom:9px">
       <span class="tile sm" style="width:32px;height:32px;border-radius:10px;background:rgba(212,175,55,.2);color:#F4E2A8;box-shadow:none">${icon('shield', '', 16)}</span>
       <div class="flex-1">
@@ -48,17 +48,17 @@ export const adminLoginInner = `
     <div style="margin-top:4px">${dfield('user', 'admin_khan', false, `<span style="color:#6FE0A4;display:grid;place-items:center">${icon('checkC', '', 16)}</span>`)}</div>
     ${dlab('পাসওয়ার্ড', true)}
     <div style="margin-top:4px">${dfield('lock', '••••••••••', true, `<span style="color:#8FA5C8;display:grid;place-items:center">${icon('eye', '', 16)}</span>`)}</div>
-    <div class="btn" style="height:42px;margin-top:10px;font-size:13.5px;background:linear-gradient(120deg,#FBE9AE 0%,#D4AF37 45%,#A47E1B 100%);color:#1C1503;box-shadow:0 16px 28px -14px rgba(212,175,55,.95),inset 0 1px 0 rgba(255,255,255,.6)">${icon('lock')} অ্যাডমিন লগইন করুন</div>
+    <div class="btn" style="height:38px;margin-top:8px;font-size:13.5px;background:linear-gradient(120deg,#FBE9AE 0%,#D4AF37 45%,#A47E1B 100%);color:#1C1503;box-shadow:0 16px 28px -14px rgba(212,175,55,.95),inset 0 1px 0 rgba(255,255,255,.6)">${icon('lock')} অ্যাডমিন লগইন করুন</div>
     <div style="text-align:center;margin-top:7px;font-size:10px;color:#8FA5C8">পাসওয়ার্ড ভুলে গেছেন? <b style="color:#F1DC9C">রিকভারি কোড ব্যবহার করুন</b></div>
   </div>
 
   <!-- first-time setup -->
-  <div style="display:flex;align-items:center;gap:9px;margin:10px 2px 7px">
+  <div style="display:flex;align-items:center;gap:9px;margin:7px 2px 5px">
     <span style="flex:1;height:1px;background:linear-gradient(90deg,rgba(212,175,55,0),rgba(212,175,55,.5))"></span>
     <span style="font-size:9px;font-weight:700;color:#F1DC9C;letter-spacing:.4px">প্রথমবার? · FIRST-TIME SETUP</span>
     <span style="flex:1;height:1px;background:linear-gradient(90deg,rgba(212,175,55,.5),rgba(212,175,55,0))"></span>
   </div>
-  <div style="border-radius:22px;padding:12px 13px 11px;background:linear-gradient(165deg,rgba(212,175,55,.17),rgba(255,255,255,.035));border:1px solid rgba(212,175,55,.42);box-shadow:0 24px 44px -28px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.2);position:relative">
+  <div style="border-radius:22px;padding:9px 12px 9px;background:linear-gradient(165deg,rgba(212,175,55,.17),rgba(255,255,255,.035));border:1px solid rgba(212,175,55,.42);box-shadow:0 24px 44px -28px rgba(0,0,0,.95),inset 0 1px 0 rgba(255,255,255,.2);position:relative">
     <div class="row" style="gap:8px">
       <span style="width:29px;height:29px;border-radius:10px;display:grid;place-items:center;background:rgba(212,175,55,.26);color:#F6E7B6;flex:none">${icon('gear', '', 16)}</span>
       <div>
@@ -66,18 +66,18 @@ export const adminLoginInner = `
         <div style="font-family:var(--lat);font-size:8px;letter-spacing:1.4px;color:#C9B476;font-weight:600;margin-top:2px">ONE-TIME CREDENTIAL SETUP</div>
       </div>
     </div>
-    <div style="font-size:11px;font-weight:600;color:#EAF1FC;margin:9px 0 6px;line-height:1.4">প্রথমবার অ্যাডমিন ইউজারনেম ও পাসওয়ার্ড সেট করুন</div>
+    <div style="font-size:11px;font-weight:600;color:#EAF1FC;margin:6px 0 5px;line-height:1.4">প্রথমবার অ্যাডমিন ইউজারনেম ও পাসওয়ার্ড সেট করুন</div>
     <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:7px">
       <div>${dlab('ইউজারনেম', true)}<div style="margin-top:3px">${dfield('user', 'admin_khan')}</div></div>
       <div>${dlab('পাসওয়ার্ড', true)}<div style="margin-top:3px">${dfield('lock', '••••••••••', true)}</div></div>
     </div>
-    <div style="margin-top:7px">${dlab('কনফার্ম পাসওয়ার্ড', true)}<div style="margin-top:3px">${dfield('check', '••••••••••', true, `<span style="color:#6FE0A4;display:grid;place-items:center">${icon('checkC', '', 16)}</span>`)}</div></div>
-    <div class="btn" style="height:40px;margin-top:9px;font-size:13px;background:linear-gradient(120deg,#5E9BFF 0%,#1E6BFF 52%,#1247C2 100%);color:#fff;box-shadow:0 16px 28px -14px rgba(30,107,255,.95),inset 0 1px 0 rgba(255,255,255,.4)">${icon('checkC')} সেটআপ সম্পন্ন করুন</div>
+    <div style="margin-top:5px">${dlab('কনফার্ম পাসওয়ার্ড', true)}<div style="margin-top:3px">${dfield('check', '••••••••••', true, `<span style="color:#6FE0A4;display:grid;place-items:center">${icon('checkC', '', 16)}</span>`)}</div></div>
+    <div class="btn" style="height:36px;margin-top:7px;font-size:13px;background:linear-gradient(120deg,#5E9BFF 0%,#1E6BFF 52%,#1247C2 100%);color:#fff;box-shadow:0 16px 28px -14px rgba(30,107,255,.95),inset 0 1px 0 rgba(255,255,255,.4)">${icon('checkC')} সেটআপ সম্পন্ন করুন</div>
     <div style="text-align:center;font-size:8.5px;color:#C9B476;margin-top:6px">সেটআপ শুধুমাত্র একবারই করা যাবে · এরপর শুধু লগইন</div>
   </div>
 
   <!-- security note -->
-  <div style="margin-top:9px;display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)">
+  <div style="margin-top:7px;display:flex;align-items:center;gap:9px;padding:7px 10px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12)">
     <span style="width:30px;height:30px;border-radius:10px;display:grid;place-items:center;background:rgba(30,107,255,.18);color:#8CB7FF;flex:none">${icon('shield', '', 16)}</span>
     <div>
       <div style="font-size:11.5px;font-weight:700;color:#DDE8F8;line-height:1.2">শুধুমাত্র অনুমোদিত অ্যাডমিন প্রবেশ করবেন</div>
